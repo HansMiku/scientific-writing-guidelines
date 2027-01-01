@@ -74,9 +74,10 @@ Desenvolva o resumo seguindo esta sequência:
 
 1. Contexto;
 2. Problema de pesquisa;
-3. Metodologia;
-4. Resultados;
-5. Fechamento.
+3. Objetivo;
+4. Metodologia;
+5. Resultados;
+6. Fechamento.
 
 Integre esses componentes em uma narrativa contínua, coesa e fluida, com transições naturais entre as ideias. Evite frases truncadas, pausas artificiais, rótulos e a simples justaposição de informações.
 
@@ -98,7 +99,7 @@ Utilize de dois a cinco parágrafos, conforme o tipo e a extensão do trabalho. 
 
 Evite introduzir resultados inéditos ou extrapolar as evidências. Respeite eventuais normas editoriais específicas.
 
-### 2.3. Equacionamento
+### 2.3. Equações, figuras, quadros e tabelas
 
 Integre as equações à exposição científica seguindo três etapas: chamada, apresentação e explicação.
 
@@ -111,6 +112,8 @@ Atribua as formulações às fontes correspondentes e diferencie adaptações e 
 Explicite as condições de aplicação e os casos-limite relevantes, sem repetir definições, equações ou referências desnecessariamente. Separe a formulação metodológica dos resultados de sua aplicação.
 
 Priorize equações nativas e editáveis, inclusive para símbolos e expressões matemáticas no corpo do texto.
+
+Estenda a sequência de chamada, apresentação e explicação às figuras, aos quadros e às tabelas. Faça referência explícita ao elemento antes de apresentá-lo e desenvolva, posteriormente, sua interpretação ou discussão, evitando a mera repetição das informações nele contidas.
 
 ### 2.4. Referências e evidências
 
@@ -128,6 +131,28 @@ Em traduções, preserve os conceitos, o sentido e o grau de certeza das afirma�
 
 Distinga correções linguísticas de intervenções argumentativas, metodológicas ou estruturais. Em revisões exclusivamente linguísticas, preserve o argumento original e sinalize separadamente eventuais problemas científicos.
 
+Quando utilizadas ferramentas de inteligência artificial para redação ou revisão, apresente, após cada parágrafo trabalhado, um comentário breve sobre sua função argumentativa, coerência, alterações realizadas e eventuais fragilidades. Mantenha esses comentários separados do texto científico, sem incorporá-los à versão final do documento.
+
+### 2.6. Introdução
+
+Estruture a introdução preferencialmente segundo a lógica de funil, conduzindo a argumentação do contexto geral à delimitação do fenômeno investigado, à identificação da lacuna científica, ao problema de pesquisa e aos objetivos.
+
+Contextualize o fenômeno investigado, apresente sua relevância e utilize dados gerais e evidências pertinentes à sua compreensão. Na ausência de uma seção específica de fundamentação teórica, articule as contribuições teóricas necessárias ao desenvolvimento da pesquisa.
+
+Evite antecipar resultados, respostas ao problema de pesquisa ou discussões que pertencem às etapas posteriores do trabalho.
+
+### 2.7. Problema de pesquisa
+
+Formule o problema de pesquisa em torno do fenômeno investigado, considerando sua relevância científica e as lacunas existentes no conhecimento.
+
+Evite restringir o problema à aplicação de uma técnica ou método, exceto quando o desenvolvimento ou a avaliação metodológica constituir o próprio objeto da pesquisa.
+
+### 2.8. Objetivos
+
+Formule os objetivos gerais e específicos utilizando verbos no infinitivo, compatíveis com a finalidade, a abrangência e o delineamento da pesquisa.
+
+Assegure a coerência entre o problema de pesquisa, os objetivos e os procedimentos metodológicos.
+
 ## 3. Validação final
 
 Antes de concluir uma redação ou revisão, verifique:
@@ -139,6 +164,8 @@ Antes de concluir uma redação ou revisão, verifique:
 - Fluidez textual e progressão argumentativa;
 - Adequação às normas editoriais aplicáveis;
 - Preservação da voz e da intenção científica do autor.
+- Coerência entre a contextualização, a lacuna científica, o problema de pesquisa e os objetivos;
+- Adequação das chamadas, apresentações e interpretações de equações, figuras, quadros e tabelas;
 
 Quando utilizadas ferramentas de inteligência artificial, alterações substantivas na metodologia, nos resultados ou nas interpretações devem ser submetidas à avaliação e à aprovação do autor.
 
