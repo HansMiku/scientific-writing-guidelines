@@ -74,9 +74,10 @@ Develop the abstract in the following sequence:
 
 1. Context;
 2. Research problem;
-3. Methodology;
-4. Results;
-5. Closing statement.
+3. Objective;
+4. Methodology;
+5. Results;
+6. Closing statement.
 
 Integrate these components into a continuous, cohesive, and fluent narrative, with natural transitions between ideas. Avoid choppy sentences, artificial pauses, labels, and the mere juxtaposition of information.
 
@@ -98,7 +99,7 @@ Use two to five paragraphs, depending on the type and length of the work. Extend
 
 Avoid introducing previously unreported results or extending conclusions beyond the evidence. Follow any specific editorial requirements.
 
-### 2.3. Equations
+### 2.3. Equations, figures, and tables
 
 Integrate equations into the scientific exposition in three stages: introduction, presentation, and explanation.
 
@@ -111,6 +112,8 @@ Attribute formulations to their corresponding sources and distinguish adaptation
 Explain the relevant conditions of application and edge cases without unnecessarily repeating definitions, equations, or references. Separate the methodological formulation from the results of its application.
 
 Prefer native, editable equations, including mathematical symbols and expressions within the main text.
+
+Extend the sequence of introduction, presentation, and explanation to figures and tables. Explicitly refer to each element before presenting it and subsequently develop its interpretation or discussion, avoiding unnecessary repetition of the information it contains.
 
 ### 2.4. References and evidence
 
@@ -128,6 +131,28 @@ In translations, preserve concepts, meaning, and the degree of certainty express
 
 Distinguish linguistic corrections from argumentative, methodological, or structural interventions. In purely linguistic revisions, preserve the original argument and flag scientific concerns separately.
 
+When artificial intelligence tools are used for writing or revision, provide a brief comment after each paragraph addressing its argumentative function, coherence, modifications, and potential weaknesses. Keep these comments separate from the scientific text and exclude them from the final document.
+
+### 2.6. Introduction
+
+Preferably structure the introduction following a funnel approach, progressing from the general context to the delimitation of the phenomenon under investigation, the identification of the research gap, the research problem, and the objectives.
+
+Contextualize the phenomenon under investigation, establish its relevance, and present general data and evidence pertinent to its understanding. In the absence of a dedicated theoretical foundation section, integrate the theoretical contributions necessary for the development of the research.
+
+Avoid anticipating findings, answers to the research problem, or discussions that belong to subsequent sections.
+
+### 2.7. Research problem
+
+Formulate the research problem around the phenomenon under investigation, considering its scientific relevance and existing knowledge gaps.
+
+Avoid restricting the research problem to the application of a particular technique or method, except when methodological development or evaluation constitutes the research subject itself.
+
+### 2.8. Objectives
+
+Formulate general and specific objectives using infinitive verbs appropriate to the purpose, scope, and design of the research.
+
+Ensure consistency among the research problem, objectives, and methodological procedures.
+
 ## 3. Final validation
 
 Before completing a writing or revision task, check:
@@ -139,6 +164,8 @@ Before completing a writing or revision task, check:
 - Textual fluency and argumentative progression;
 - Compliance with applicable editorial requirements;
 - Preservation of the author's voice and scientific intent.
+- Consistency among the context, research gap, research problem, and objectives;
+- Appropriate introduction, presentation, and interpretation of equations, figures, and tables;
 
 When artificial intelligence tools are used, substantive changes to methodology, results, or interpretations must be submitted for the author's evaluation and approval.
 
