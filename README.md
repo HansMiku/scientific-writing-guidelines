@@ -175,6 +175,11 @@ These guidelines are intended to support scientific writing and revision and do 
 
 Regardless of whether artificial intelligence tools are used, authors must verify the accuracy of information, the validity of references, the integrity of data, the appropriateness of methods, and the consistency of interpretations. Authors retain full responsibility for the scientific, ethical, and intellectual integrity of the final content.
 
+## Related projects
+
+- [Scientific Formatting Guidelines](https://github.com/HansMiku/scientific-formatting-guidelines) — Guidelines for scientific formatting and presentation.
+- [Research Project Seed](https://github.com/HansMiku/research-project-seed) — A reusable protocol for initializing, organizing, and managing AI-assisted research projects.
+
 ## License
 
 This work is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE) for the full terms.
