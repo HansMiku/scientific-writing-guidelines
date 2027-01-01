@@ -145,11 +145,29 @@ Avoid anticipating findings, answers to the research problem, or discussions tha
 
 Formulate the research problem around the phenomenon under investigation, considering its scientific relevance and existing knowledge gaps.
 
-Avoid restricting the research problem to the application of a particular technique or method, except when methodological development or evaluation constitutes the research subject itself.
+Express the research problem through an overarching research question, supplemented by specific research questions where appropriate.
 
-### 2.8. Objectives
+Delimit the object of investigation and its spatial and temporal scope, where applicable.
 
-Formulate general and specific objectives using infinitive verbs appropriate to the purpose, scope, and design of the research.
+Avoid restricting the research problem to the application of a technique or method, except when methodological development or evaluation constitutes the object of investigation itself.
+
+Ensure conceptual coherence between research questions and objectives without reducing the objectives to mere repetitions of the questions in declarative form. Research questions should express what the investigation seeks to answer, whereas objectives should establish its scientific purpose.
+
+### 2.8. Research objectives
+
+Formulate general and specific objectives using infinitive verbs appropriate to the purpose, scope, and design of the research, preferably using a single main verb per objective.
+
+Consider the nature of the scientific work when presenting research objectives. Explicitly stating specific objectives is particularly appropriate in doctoral dissertations, master's theses, and undergraduate monographs. In scientific articles, prioritize a concise and integrated formulation of objectives, avoiding their explicit subdivision when unnecessary and adhering to the journal's editorial guidelines.
+
+Prioritize the conceptual dimension of the objectives, orienting them toward the phenomenon under investigation and addressing the research problem.
+
+Distinguish means from ends when formulating research objectives. Objectives should express the scientific purpose of the investigation, whereas methods, techniques, and tools constitute the means employed to achieve it. Therefore, avoid formulating objectives centered on the application of methods, except when methodological development or evaluation constitutes the object of investigation itself.
+
+Avoid anticipating results, conclusions, or causal relationships that have not yet been demonstrated.
+
+Ensure that specific objectives are complementary and collectively contribute to achieving the general objective.
+
+Organize specific objectives in a logical sequence, avoiding confusion with operational research steps.
 
 Ensure consistency among the research problem, objectives, and methodological procedures.
 
@@ -166,6 +184,7 @@ Before completing a writing or revision task, check:
 - Preservation of the author's voice and scientific intent.
 - Consistency among the context, research gap, research problem, and objectives;
 - Appropriate introduction, presentation, and interpretation of equations, figures, and tables;
+- Verify consistency among the contextualization, scientific gap, research problem, and objectives, ensuring that the objectives express the scientific purpose of the investigation, distinguish means from ends, and neither merely repeat the research questions nor anticipate results;
 
 When artificial intelligence tools are used, substantive changes to methodology, results, or interpretations must be submitted for the author's evaluation and approval.
 
