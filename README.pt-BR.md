@@ -175,6 +175,11 @@ Estas diretrizes constituem um recurso de apoio à redação e à revisão cient
 
 Independentemente da utilização de ferramentas de inteligência artificial, cabe aos autores verificar a exatidão das informações, a validade das referências, a integridade dos dados, a adequação dos métodos e a consistência das interpretações. A responsabilidade pela integridade científica, ética e intelectual do conteúdo final permanece integralmente com seus autores.
 
+## Projetos relacionados
+
+- [Scientific Formatting Guidelines](https://github.com/HansMiku/scientific-formatting-guidelines) — Diretrizes de formatação e apresentação científica.
+- [Research Project Seed](https://github.com/HansMiku/research-project-seed) — Protocolo reutilizável para inicialização, organização e gerenciamento de projetos científicos assistidos por IA.
+
 ## Licença
 
 Este trabalho está licenciado sob a [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Consulte o arquivo [LICENSE](LICENSE) para os termos completos.
