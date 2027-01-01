@@ -145,11 +145,29 @@ Evite antecipar resultados, respostas ao problema de pesquisa ou discussões que
 
 Formule o problema de pesquisa em torno do fenômeno investigado, considerando sua relevância científica e as lacunas existentes no conhecimento.
 
+Expresse o problema por meio de uma questão norteadora, complementada por questões específicas quando pertinente.
+
+Delimite o objeto de investigação e sua abrangência espacial e temporal, quando aplicável.
+
 Evite restringir o problema à aplicação de uma técnica ou método, exceto quando o desenvolvimento ou a avaliação metodológica constituir o próprio objeto da pesquisa.
+
+Assegure a coerência conceitual entre as questões de pesquisa e os objetivos, sem que estes sejam meras repetições das perguntas em forma afirmativa. As questões devem expressar aquilo que se pretende responder, enquanto os objetivos devem estabelecer a finalidade científica da investigação.
 
 ### 2.8. Objetivos
 
-Formule os objetivos gerais e específicos utilizando verbos no infinitivo, compatíveis com a finalidade, a abrangência e o delineamento da pesquisa.
+Formule os objetivos gerais e específicos utilizando verbos no infinitivo, compatíveis com a finalidade, a abrangência e o delineamento da pesquisa, preferencialmente com um único verbo principal por objetivo.
+
+Considere a natureza do trabalho científico ao apresentar os objetivos. A explicitação dos objetivos específicos é particularmente pertinente em teses, dissertações e monografias. Em artigos científicos, priorize uma formulação concisa e integrada dos objetivos, evitando sua subdivisão explícita quando desnecessária e respeitando as diretrizes editoriais do periódico.
+
+Priorize a dimensão conceitual dos objetivos, orientando-os ao fenômeno investigado e à resolução do problema de pesquisa.
+
+Distinga os meios dos fins ao formular os objetivos. Os objetivos devem expressar a finalidade científica da investigação, enquanto os métodos, técnicas e ferramentas constituem os meios empregados para alcançá-la. Evite, portanto, formular objetivos centrados na aplicação de métodos, exceto quando o desenvolvimento ou a avaliação metodológica constituir o próprio objeto da pesquisa.
+
+Evite antecipar resultados, conclusões ou relações causais ainda não demonstradas.
+
+Assegure que os objetivos específicos sejam complementares e contribuam conjuntamente para o alcance do objetivo geral.
+
+Organize os objetivos específicos em uma sequência lógica, evitando confundi-los com etapas operacionais da pesquisa.
 
 Assegure a coerência entre o problema de pesquisa, os objetivos e os procedimentos metodológicos.
 
@@ -166,6 +184,7 @@ Antes de concluir uma redação ou revisão, verifique:
 - Preservação da voz e da intenção científica do autor.
 - Coerência entre a contextualização, a lacuna científica, o problema de pesquisa e os objetivos;
 - Adequação das chamadas, apresentações e interpretações de equações, figuras, quadros e tabelas;
+- Verificar a coerência entre a contextualização, a lacuna científica, o problema de pesquisa e os objetivos, assegurando que estes expressem a finalidade científica da investigação, distingam os meios dos fins e não constituam meras repetições das questões de pesquisa nem antecipem resultados;
 
 Quando utilizadas ferramentas de inteligência artificial, alterações substantivas na metodologia, nos resultados ou nas interpretações devem ser submetidas à avaliação e à aprovação do autor.
 
